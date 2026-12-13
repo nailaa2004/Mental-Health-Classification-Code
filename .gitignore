@@ -1,0 +1,30 @@
+
+# Datasets and generated results
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.json
+*.zip
+*.png
+test_predictions*
+data/
+
+# Trained models and private arrays
+*.joblib
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.sav
+
+# Notebooks and Python temporary files
+*.ipynb
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Environment and credentials
+.env
+.env.*
+*.key
